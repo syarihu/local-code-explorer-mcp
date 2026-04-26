@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "local-file-search": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "/Users/syarihu/git/syarihu/local-code-explorer-mcp",
+        "run",
+        "python",
+        "server.py"
+      ]
+    }
+  }
+}
